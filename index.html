@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>HashLedger</title>
+<body style="font-family:system-ui;background:#0a1812;color:#d8ffe2;text-align:center;padding:40px">
+<h1>HASHLEDGER</h1><p>Miner rewards, proven on Parano1d. Sample data:</p>
+<pre id="out"></pre>
+<script>
+const rows=[["miner-a",120.5,1.25],["miner-b",98.0,1.02],["miner-a",131.0,1.36]];
+document.getElementById("out").textContent=rows.map(r=>r.join("  ")).join("\n")+"\nchain: recompute with hashledger.py";
+</script></body>
